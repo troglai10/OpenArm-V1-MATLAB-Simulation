@@ -4,7 +4,7 @@ from copy import deepcopy
 from pathlib import Path
 import xml.etree.ElementTree as ET
 
-root = Path(__file__).resolve().parent
+root = Path(__file__).resolve().parent.parent
 repo = root / "source/openarm_description-main"
 
 src = repo / "assets/robot/openarm_v1.0/urdf/example/v1.urdf"
